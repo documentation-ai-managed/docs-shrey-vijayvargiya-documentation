@@ -1,0 +1,66 @@
+---
+title: Design Tools
+description: Explore Kixi's comprehensive suite of design tools
+---
+
+## Core Tools
+
+<Columns cols={3}>
+  <Card title="Shape Tools" icon="square" href="#" cta="Learn More">
+    Create perfect shapes, lines, and curves with precision.
+  </Card>
+  <Card title="Text Editor" icon="type" href="#" cta="Learn More">
+    Add and style text with advanced typography options.
+  </Card>
+  <Card title="Color Palette" icon="palette" href="#" cta="Learn More">
+    Access millions of colors and create custom palettes.
+  </Card>
+</Columns>
+
+## Advanced Features
+
+<Tabs>
+  <Tab title="AI Assistant" icon="sparkles">
+    Let AI help generate design elements and suggest improvements.
+    ````javascript
+    const aiSuggest = async (design) => {
+      return await fetch('/api/ai/suggest', {
+        method: 'POST',
+        body: JSON.stringify({ design })
+      });
+    };
+    ````
+  </Tab>
+  <Tab title="Animation" icon="play-circle">
+    Add motion and interactivity to your designs.
+  </Tab>
+  <Tab title="3D Effects" icon="box">
+    Create depth and dimension with 3D transformations.
+  </Tab>
+</Tabs>
+
+<Steps>
+  <Step title="Select Tool" icon="mouse-pointer">
+    Choose the appropriate tool from the toolbar.
+  </Step>
+  <Step title="Apply to Canvas" icon="edit">
+    Click and drag to apply the tool to your design.
+  </Step>
+  <Step title="Customize" icon="settings">
+    Adjust settings in the properties panel.
+  </Step>
+  <Step title="Save Changes" icon="save">
+    Auto-save ensures your work is never lost.
+  </Step>
+</Steps>
+
+<ExpandableGroup>
+  <Expandable title="Keyboard Shortcuts" default-open="true">
+    Learn shortcuts like `Ctrl+Z` for undo, `Ctrl+Y` for redo, and `Ctrl+C/V` for copy/paste.
+  </Expandable>
+  <Expandable title="Custom Brushes" default-open="false">
+    Create and save your own brush presets for consistent styling.
+  </Expandable>
+</ExpandableGroup>
+
+<Callout kind="success">Master these tools and you'll be creating professional designs in no time!</Callout>

@@ -1,0 +1,65 @@
+---
+title: Integrations
+description: Connect Kixi with other tools and services
+---
+
+## Popular Integrations
+
+<Columns cols={2}>
+  <Card title="Google Drive" icon="cloud" href="#" cta="Connect" horizontal>
+    Sync your designs with Google Drive for easy storage and sharing.
+  </Card>
+  <Card title="Slack" icon="message-square" href="#" cta="Connect" horizontal>
+    Get notifications and share designs directly in Slack channels.
+  </Card>
+</Columns>
+
+## API Integration
+
+<Tabs>
+  <Tab title="REST API" icon="code">
+    Integrate Kixi programmatically using our REST API.
+    ````javascript
+    const createDesign = async (data) => {
+      const response = await fetch('/api/designs', {
+        method: 'POST',
+        headers: { 'Authorization': `Bearer ${token}` },
+        body: JSON.stringify(data)
+      });
+      return response.json();
+    };
+    ````
+  </Tab>
+  <Tab title="Webhooks" icon="webhook">
+    Receive real-time updates via webhooks when designs are modified.
+  </Tab>
+</Tabs>
+
+<Steps>
+  <Step title="Choose Service" icon="settings">
+    Select the service you want to integrate with.
+  </Step>
+  <Step title="Generate API Key" icon="key">
+    Create an API key in your Kixi account settings.
+  </Step>
+  <Step title="Configure Connection" icon="plug">
+    Enter your credentials in the target service.
+  </Step>
+  <Step title="Test Integration" icon="check-circle">
+    Verify the connection works correctly.
+  </Step>
+</Steps>
+
+<Expandable title="Security Considerations" default-open="true">
+  Always use secure connections (HTTPS) and never share your API keys publicly.
+</Expandable>
+
+<Callout kind="info">Need a custom integration? Contact our developer support team for assistance.</Callout>
+
+## Supported Formats
+
+| Service | Input | Output |
+|---------|-------|--------|
+| Figma | Import | Export |
+| Sketch | Import | Export |
+| Adobe XD | Import | Export |

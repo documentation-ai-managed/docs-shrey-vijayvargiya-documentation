@@ -1,0 +1,61 @@
+---
+title: Getting Started
+description: Step-by-step guide to set up and begin using Kixi
+---
+
+## Account Setup
+
+<Tabs>
+  <Tab title="Web" icon="globe">
+    Visit kixi.com and click "Sign Up" to create your account.
+  </Tab>
+  <Tab title="Mobile" icon="smartphone">
+    Download the Kixi app from the App Store or Google Play and register.
+  </Tab>
+</Tabs>
+
+<Steps>
+  <Step title="Create Account" icon="user-plus">
+    Provide your email and password to set up your Kixi account.
+    ````javascript
+    const signup = async (email, password) => {
+      const response = await fetch('/api/signup', {
+        method: 'POST',
+        body: JSON.stringify({ email, password })
+      });
+      return response.json();
+    };
+    ````
+  </Step>
+  <Step title="Verify Email" icon="mail">
+    Check your inbox for a verification link and click to activate your account.
+  </Step>
+  <Step title="Complete Profile" icon="settings">
+    Add your name, profile picture, and design preferences.
+  </Step>
+</Steps>
+
+## Your First Design
+
+<Columns cols={2}>
+  <Card title="Start with Template" icon="file-text" href="#" cta="Browse Templates">
+    Choose from our curated collection of professional templates.
+  </Card>
+  <Card title="Blank Canvas" icon="plus" href="#" cta="Create New">
+    Begin with a clean slate and build your design from scratch.
+  </Card>
+</Columns>
+
+<Expandable title="Need inspiration?" default-open="false">
+  Explore our gallery of user-created designs to get ideas and see what's possible with Kixi.
+</Expandable>
+
+<Callout kind="tip">Pro tip: Use keyboard shortcuts like Ctrl+S (Cmd+S on Mac) to save your work frequently.</Callout>
+
+## Troubleshooting
+
+| Issue | Solution |
+|-------|----------|
+| Can't log in | Reset your password or contact support |
+| Design not saving | Check your internet connection and try again |
+| Tool not working | Refresh the page or update your browser |
